@@ -1,0 +1,12 @@
+{
+  "channel": "stable",
+  "site": "https://updates.vibemon.dev",
+  "keep": 3,
+  "current": null,
+  "previous": [],
+  "withdrawn": [],
+  "policy": {
+    "minimum": null,
+    "rollout": 100
+  }
+}
