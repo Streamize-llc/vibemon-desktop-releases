@@ -88,7 +88,7 @@ Every project with fresh work becomes a suggestion, with a draft sized for X (28
 <td width="50%" valign="top">
 
 ### 🟡 A menu bar that tells you when to post
-The slime bounces while your agents work, sleeps when they rest and turns yellow when something is worth posting, with the count beside it (on Windows, a spark instead of the number). Press **⌘⇧Space** or **Ctrl+Shift+Space** for the small window with today's pick.
+The slime bounces while your agents work, sleeps when they rest and turns yellow when something is worth posting, with the count beside it (on Windows, a spark instead of the number). Press **⌘⇧Space** or **Ctrl+Shift+Space** for the small window. It opens on **what is waiting for you**: a session that needs your approval, one that asked a question, one that finished while you were elsewhere. Today's pick is below it.
 
 </td>
 </tr>
@@ -106,7 +106,7 @@ Your week in numbers, on a card you can post. It shows counts only. Your code, p
 <td width="50%" valign="top">
 
 ### 📋 Where every project left off
-The same sessions give each project a short handoff: what got done, what the record does not show and the next step, with the sessions behind each line. Useful when you come back tomorrow.
+The same sessions give each project a short handoff: **what the agent reported**, **what the record shows** (tests passed, committed, pushed), what it does not show and the next step, with the sessions behind each line. Useful when you come back tomorrow.
 
 </td>
 </tr>
