@@ -32,7 +32,7 @@
 <br>
 
 > [!NOTE]
-> macOS·Windows 최신 버전은 [**updates.vibemon.dev**](https://updates.vibemon.dev)에서 받아요. 0.3부터는 Google로 로그인한 뒤에 써요. 로그인만으로는 아무것도 읽거나 보내지 않아요. 읽을 프로젝트는 내가 고르고, 보내는 기능은 하나씩 켤 때까지 꺼져 있어요.
+> macOS·Windows 최신 버전은 [**updates.vibemon.dev**](https://updates.vibemon.dev)에서 받아요. 먼저 Google이나 휴대폰 앱에서 쓰는 계정으로 로그인해요. 로그인만으로는 아무것도 읽거나 보내지 않아요. 읽을 프로젝트는 내가 고르고, 보내는 기능은 하나씩 켤 때까지 꺼져 있어요.
 
 ## 왜 Vibemon인가요
 

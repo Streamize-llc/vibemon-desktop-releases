@@ -32,7 +32,7 @@ would care about and has an **X** and **Threads** draft waiting. Read it, press 
 <br>
 
 > [!NOTE]
-> Get the current version for macOS and Windows at **[updates.vibemon.dev](https://updates.vibemon.dev)**. From 0.3 you sign in with Google first. Signing in by itself reads nothing and sends nothing: you choose which projects to read, and each kind of sending is off until you turn it on.
+> Get the current version for macOS and Windows at **[updates.vibemon.dev](https://updates.vibemon.dev)**. You sign in first, with Google or with the account you already use in the phone app. Signing in by itself reads nothing and sends nothing: you choose which projects to read, and each kind of sending is off until you turn it on.
 
 ## Why Vibemon
 
