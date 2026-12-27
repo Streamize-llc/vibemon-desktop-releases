@@ -1,6 +1,6 @@
 # What Vibemon reads, stores and sends
 
-This describes the desktop client in this repository, version 0.2. It works without an account. It reads coding-session files that are already on your computer and keeps a masked summary of the projects you choose. It sends nothing to any service unless you turn on one of the features under **What leaves the app**: a coding tool that rewrites drafts, a Vibemon account, or SNS posting.
+This describes the desktop client in this repository, version 0.3. You sign in with a Vibemon account before you use it; signing in by itself reads no records and sends none. It reads coding-session files that are already on your computer and keeps a masked summary of the projects you choose. Official builds check for updates and report errors as described under **What leaves the app**. Looking for ideas, account sync and publishing are each off until you turn them on.
 
 ## What it reads
 
@@ -14,7 +14,7 @@ This describes the desktop client in this repository, version 0.2. It works with
 | Whether those sessions still run, and when their terminal last took input | The system process list (`ps` on macOS and Linux, `tasklist` on Windows) for the process ids in those files, and the last-input time of the terminal each one runs in (macOS and Linux only) | Every 6 seconds while any session is open |
 | Codex's list of open threads | The local socket Codex opens for its own apps, `app-server-control/app-server-control.sock` under each `.codex` folder | Every 4 seconds while the socket exists |
 
-The files are opened read-only. Vibemon does not read Claude Code's or Codex's login files or tokens, does not change their settings or hooks, and does not approve anything on their behalf. It runs one of them only when you choose it to rewrite a draft (see **Draft rewriting**).
+The files are opened read-only. Vibemon does not read Claude Code's or Codex's login files or tokens, does not change their settings or hooks, and does not approve anything on their behalf. It runs one of them only to write posts, after you agree, and to make an app when you press the button for it (see **Ideas and drafts**).
 
 From the Codex socket it only asks for the list of threads and their state. It never starts, resumes or answers a thread, and it does not connect to the socket a Claude Code session opens for messages. The process list is asked only about the process ids found in the state files: whether each still runs, when it started (so that a reused id is not taken for the session) and which terminal it is in.
 
@@ -38,24 +38,33 @@ For each selected project Vibemon keeps:
 - per session: tool, start and end time, branch name, counts of requests, edits and commands, whether a test, commit, push or deploy command ran without failing, whether the tests passed or failed, how long the agent worked (the turn times the tool recorded, by hour), whether a script rather than a person started it, how many helper agents it started, and whether its work was in the project it was started in;
 - per request: up to 260 characters of what you asked and up to 900 characters of the tool's closing report, for at most 8 requests per session. Only requests a person typed are kept, not text a tool or a script put into the session;
 - per session, up to 400 characters of the note the tool itself left about what comes next, when nothing was asked after it;
-- a summary, drafts for X and Threads, your edits to those drafts, your notes and your corrections;
+- a summary, ideas for posts with their drafts for X and Threads, the titles of ideas already suggested, your edits, your introduction of each product, its address, goal, tone, words to keep out and places to post, when you opened a post, said it went up and answered somebody, the last 80 posts that went out with their text, your notes and your corrections;
+- the apps you made: what you said to make them, their looks, what you ticked and typed in them, their alerts, and the last 40 pieces of work they handed to a session with its state;
 - your settings.
 
 Before any text is kept or shown, paths under your home folder, e-mail addresses and credential-shaped strings are replaced with `[hidden]` or `[email]`. Source code, diffs, tool output, file contents and full transcripts are not kept. Masking follows patterns. It cannot know that a sentence is confidential, so read a draft before you copy it.
 
-Summaries and drafts are produced by fixed rules on your computer. With the default setting no model is called. They repeat sentences from the session and can be rough or wrong. A summary keeps **The agent reported** apart from **Seen in the record**, and the **Not in the record** line says what the record does not show. A mark such as "Tests passed" or "Pushed" means that command is in the record and did not fail. It does not mean the work is right, and a push is not a deploy.
+Summaries are produced by fixed rules on your computer. No model is called for them. They repeat sentences from the session and can be rough or wrong. Posts are written only by the Claude Code or Codex you choose, after you agree (see [Ideas and drafts](#ideas-and-drafts)). A summary keeps **The agent reported** apart from **Seen in the record**, and the **Not in the record** line says what the record does not show. A mark such as "Tests passed" or "Pushed" means that command is in the record and did not fail. It does not mean the work is right, and a push is not a deploy.
 
 ## Where it is kept
 
 One encrypted SQLite file under the current user's local data folder, in `com.vibemon.crew/buddy`. The key is held by macOS Keychain or Windows user DPAPI. If the store cannot be opened, the app says so in the toolbar and keeps nothing for that run.
 
-Summaries older than the period you choose (7, 30 or 90 days) are removed the next time sessions are read. At most 1,500 sessions are kept. Removing a project from the folder list deletes its summary, drafts, notes and corrections. **Erase Vibemon data on this Mac** deletes the store. None of this touches the original session files, which belong to Claude Code and Codex.
+Summaries older than the period you choose (7, 30 or 90 days) are removed the next time sessions are read. At most 1,500 sessions are kept. While an app you made shows earlier days, one short line for each day is kept longer, up to a year: project names, times, the number of sessions and failed tests, and up to twelve session titles. You can turn that off in the settings of that app, and it goes when the app is deleted. Removing a project from the folder list deletes its summary, drafts, notes, corrections and those days. **Erase Vibemon data on this Mac** deletes the store. None of this touches the original session files, which belong to Claude Code and Codex.
 
 Operating-system backups, file metadata and clipboard history are outside this encryption.
 
 ## What leaves the app
 
-With the default settings, nothing is sent over a network except update checks. The features below send data only after you turn them on. The crate that reads sessions has no network client, the screens have no network permission, and a test fails the build if either changes.
+Official builds can check for updates and send diagnostic reports even before sign-in. The crate that reads sessions has no network client, the screens have no network permission, and a test fails the build if either changes.
+
+### Error and crash reports
+
+Official macOS and Windows builds send technical failures to VibeMon's error service at `events.streamize.net`. A report includes a random event ID, time, app version, operating system, CPU architecture, affected component and error category. It can include a server status code, numeric code location or native exception code. The receiving service sees the network connection.
+
+Reports omit your account, project names, session text, prompts, drafts, file paths, command output, screenshots, raw error messages, access tokens and memory dumps. A private queue under `com.vibemon.crew/errors` allows retries after a crash or network failure. The app keeps up to 32 reports and discards reports older than seven days on its next check. You can remove the queue while the app is closed.
+
+Debug builds, the demo, smoke tests, memory-only mode, command-line tools and builds without the distributor's error endpoint do not send reports.
 
 ### Update checks
 
@@ -63,23 +72,49 @@ A build from the release workflow asks one fixed address whether a newer version
 
 Whether this computer is offered a new version early is decided on the computer, from a random number stored in `update.json` beside the store. That file also keeps the last minimum version. Neither is sent, and erasing your data draws a new number. Update packages come from the same address, and the app installs one only if it carries the release signature for exactly the announced version. Builds you make yourself have no update address and make no request.
 
-### Draft rewriting
+### Ideas and drafts
 
-**Settings → Writing engine** is **Built-in rules** by default. If you choose Claude Code or Codex and press **Rewrite with …** on a draft, Vibemon starts that program from its usual install folder, in an empty temporary folder, with tools and your own settings turned off. It hands over the project's masked name, title, state, summary, **Not in the record** and next-step lines and up to 6 masked work entries. It does not send files, source code, paths or session transcripts. The program sends that text to its own service, Anthropic for Claude Code or OpenAI for Codex, under the account you are signed in with, and that service's terms apply. The answer is masked again and cut to the channel's length before it replaces the draft. The previous text can be restored with **Restore previous text**.
+Looking for ideas is off until you choose products on the marketing page and press **Start**. That page says what is handed over. **Look for a post once a day** in a product's settings stops it. While it is on, Vibemon starts the Claude Code or Codex you chose, at most once a day by itself and only when there is new finished work, and whenever you press **Look now**, **Read it now** or **Look at earlier work**. A product that already has a post waiting or up this week is not read again by itself. It starts that program from its usual install folder, in an empty temporary folder, with tools and your own settings turned off.
+
+It hands over, only for the projects you chose for posts and introduced, and the folders you counted to them:
+
+- up to 260 characters of each request you typed in the last seven days, or in the last 90 days when you press **Look at earlier work**, and up to 700 characters of what the tool reported back, at most 60,000 characters in all, with how many days ago it was and whether tests passed, a commit was made or a deploy ran;
+- the introduction, goal, tone and words to keep out of each product and the titles of ideas already suggested;
+- the tone you chose, your writing sample, the lines of your work type you confirmed, and each channel's purpose, audience, topics to prefer or avoid and the background you gave it.
+
+It does not send files, source code, paths, branch names or session transcripts. Everything was masked before it was stored, as described above, and is not checked again by a person. The program sends that text to its own service, Anthropic for Claude Code or OpenAI for Codex, under the account you are signed in with, and that service's terms apply. It uses a little of that account's allowance. Nothing of this goes to a Vibemon server.
+
+An answer is kept only if it names the records it was written from, uses no number that is not in them or in your introduction, and holds nothing that looks like a path, an address or a key.
+
+A few other buttons use the same program, each only when you press it. **Change it** and **Rewrite** hand over the draft, the records behind it, your introduction, your tone and what you asked for. **Write an answer** hands over the post you pasted, your introduction, your writing sample and up to six recent requests; the pasted post is not kept. **Write for it** hands over the draft and the records behind it, to tell the same story for another place. **Write a post from this** hands over the one request you chose. **Start** and **Write it with AI**, beside a product's introduction, read what that product's folders say about it: the start of the README, `PRD.md` and `CLAUDE.md` or `AGENTS.md`, the description in `package.json`, and the title and description of `index.html`. It hands over that text, masked and at most 24,000 characters, with the titles of recent work. It reads no code, and nothing is kept until you save it or agree.
+
+### Apps you make
+
+**Make your own** starts the Claude Code or Codex account you picked, only when you press the button, in the same way as above: an empty temporary folder and no tools. It hands over what you said about this app, the app as it is now, the names of its alerts and of the fields it keeps, and the part you pointed at. It does not hand over your projects, sessions or what you typed in the app. When the app's own check finds something cut off or too small, it hands that back to be repaired, at most twice, with the words that stand at that place, which can be a session's title. An app runs in a closed frame without network access and gets the facts it shows from Vibemon.
+
+Work an app hands to a session is typed into that session through its own tool, after you saw who gets it and the exact words, or at once if you chose not to be asked for this app.
+
+An app tells you something only after you allowed it for that app. With a Vibemon account the alert also goes to your own phone when **Phone** is on: the app's name and the words of the alert, and for those with a date the time, up to 60 ahead. The server removes a coming one when you turn it off, all of them when you sign out, and one it told about four days later.
 
 ### Vibemon account
 
-Only builds made with Vibemon's server address can sign in. **Vibemon account** opens Google or GitHub sign-in in your browser and receives the result on a one-time local address (`127.0.0.1`). The session is kept in its own encrypted record in the store above. It is left out of exports and diagnostic files, and erasing your data or signing out removes it. Signing in registers this computer as "Mac" or "PC", never its own name.
+Only builds made with Vibemon's server address can sign in. **Vibemon account** opens Google sign-in in your browser and receives the result on a one-time local address (`127.0.0.1`). The session is kept in its own encrypted record in the store above. It is left out of exports and diagnostic files, and erasing your data or signing out removes it. Signing in registers this computer as "Mac" or "PC", never its own name.
 
 While you are signed in and collection is not paused, the projects you set to sync (off by default for each project) are uploaded to the Vibemon server when they change and at least every five minutes. An upload holds, for at most 50 projects: the masked name, title, state, summary, **Not in the record** and next-step lines, branch name, counts, the last 30 work entries (masked title and report text), and drafts that pass the masking check. Folder paths, notes, corrections and session transcripts are not uploaded. Signing out removes this computer from the server.
 
 While you are signed in and at least one project is set to sync, what is open now is sent as well, so that your phone can show it and tell you once when a session has been stopped for you for over a minute. For an open session in a project set to sync it sends the masked title, the tool, the state (working, needs approval, asked a question, stopped, finished, running in the background), when that state began, whether it was seen directly or read from the record, whether its terminal has taken input since, and whether a script started it. Every other open session, in a project that does not sync or in a folder you did not select, is sent only as part of three numbers: how many wait, how many work, and how many have sat open for over a day. Nothing that was asked or answered is sent, nor what an approval is for. It goes out when something changes and otherwise every two to five minutes. The server keeps only the latest message from this computer and removes it when you sign out. While collection is paused, or once no project syncs any more, one message says the app stopped looking and nothing follows it. The app first asks the server whether it takes these messages; if it does not, nothing is sent and the question is asked again an hour later. The notification on your phone names the project and the kind of wait (an approval, a question, a stop), never a session's title or text, and the phone app's notification settings turn it off.
 
+With the same two conditions, a still picture of each tile on **My board** is sent so that your phone can show the board. A picture is the shown text and shapes without scripts, counted again from the projects set to sync only; a tile that reads one project that does not sync is left out. The name and line of your work type, your writing sample line, and each connected social account's stated purpose, audience and number of chosen projects go with it. It is sent when something on the board changed, at most every four minutes and once right after you change the board. The server keeps only the latest pictures from this computer and removes them when you sign out. When no project is set to sync any more, or you turn the last one off, one empty message clears them.
+
+With the same two conditions, an app you made yourself is sent as well when it is on **My board** and has a big view, so that it opens full screen on your phone. That is its page as your coding tool drew it, its name, the colors of your theme, what it shows (counted again from the projects set to sync only, without report texts and next steps, and with up to sixty earlier days when it shows those), what you ticked and typed in it, and the words and state of the last 40 pieces of work it handed to a session. What you typed in an app goes as you typed it: it is not masked. An app that shows your own requests to a coding tool is never sent, and neither are the conversation an app was made in and its earlier looks. It is sent when you change something in it, and when what it shows changed at most every ten minutes. What you change in it on the phone waits on the server until this computer has taken it, and is then removed there. **Open it on my phone** in the app's settings turns this off for one app. The server keeps only the latest version from this computer, for your own account and never for a team, and removes it when you turn that off, take the app off your board or sign out.
+
+With the same two conditions, the week of each product you chose for posts is sent when its project is set to sync (**On my phone** in the product's settings is the same switch), so that your phone can show the post and what is left. It holds this week's post for Threads and X with its title, label, why it was picked and a picture idea, what the posts are for, why there is nothing to post when there is not, the name of a new release, the product's address, up to three search phrases, what you marked this week, which of the last weeks had a post, and the titles, places and times of the last six posts you marked as posted. A post that does not pass the masking check stays on this computer, and the phone says so. Your introduction, writing sample, words to keep out, other post ideas and answers are not sent. What you mark on the phone (opened, posted, answered, read, skipped) and a post you change there wait on the server until this computer takes them, and are then removed. The server keeps only the latest week from this computer and removes it when you turn the switch off or sign out.
+
 ### SNS posting
 
 **Social accounts** links an X or Threads account through Tellscene, a posting service run by the same company. You sign in to X or Threads in your browser. The account's token is stored at Tellscene. The Vibemon server and this app never receive it; they keep only the handle and the connection state.
 
-A post is sent only after you open **Review before posting**, turn on **I'm ready to post this.** and press **Approve and post** or **Approve and schedule**. The app then sends that text, the channel, a request id and an optional time to the Vibemon server, which passes them to Tellscene for posting. Images are not posted. A scheduled post can be cancelled until it goes out, and **Disconnect** cancels that account's scheduled posts. **Open in Threads** and **Open in X** need no account. They open the service's own writing page in your browser with the text filled in, and you post it there.
+A post is sent only after you open **Review before posting**, turn on **I'm ready to post this.** and press **Approve and post** or **Approve and schedule**. The app then sends that text, the channel, a request id and an optional time to the Vibemon server, which passes them to Tellscene for posting. Images are not posted. A scheduled post can be cancelled until it goes out, and **Disconnect** cancels that account's scheduled posts. **Open in Threads** and **Open in X** need no account. They open the service's own writing page in your browser with the text filled in, and you post it there. The other places open their own writing page, and the text goes to your clipboard. **Find someone** opens the place's own search page in your browser with the words shown on the button. Vibemon does not see what you find, whether a post went up or how it did; it only keeps what you tell it.
 
 Other data leaves only when you act:
 
@@ -89,11 +124,15 @@ Other data leaves only when you act:
 | **Save PNG** | A card or cover image, to the file you pick. A card has counts only. A cover has the project name and draft title. |
 | **Export summaries** | A JSON file with project names, summaries and counts. No paths, drafts, notes or session text. |
 | **Export diagnostics file** | Version, platform and counts. No names, paths or text. |
-| A notification | "Something to post from …" with the project name and one of two fixed reasons (shipped, or done and tested), or the weekly reminder. No session text. |
+| A notification | "This week's post for …" with the product name and the title of the draft, or the weekly reminder. With **Hide project names in notifications** on, neither. No session text. |
 | A notification that a session waits | The project name and one of three fixed sentences (it needs your approval, it asked a question, it stopped until you look), once per wait after it has lasted a minute. With several at once, only how many. No session text. **Settings → Tell me when a session waits for me** turns it off. |
+
+## What a team sees
+
+If you create or join a team, the people in it see your name and, for each project you turn on for that team, its name, the titles of sessions that work or wait, how long they wait, and when the project last moved. For a product you tell people about, they also see one word for where it stands this week (a post is ready, one answer left, done), never the post, its title or its address. Every project starts off for every team. Turning one on also sets it to sync, because a team sees only what syncs. The team's board stores which plugins it shows; for a plugin you made it stores a still picture counted from the projects that team may see, marked as yours. Turning a project off, leaving, or being removed takes your part away. Nobody in a team sees conversations, code, file names or your own board. Creating a team sends its name; joining sends the invite code. Until the Vibemon server offers teams, the app shows them as not connected and sends only the question whether they exist.
 
 ## Not in this build
 
-Team spaces, post statistics, image posts and an MCP server are shown as not connected. They do nothing, send nothing, and store no credentials. Without Vibemon's server address in the build, the account, sync and SNS posting features above are shown as not available and send nothing. The **Assistant preview** page shows what an assistant would receive for the scope you pick; it is a preview on your computer only.
+Post statistics, image posts, uploading a plugin to the market and an MCP server are shown as not connected. They do nothing, send nothing, and store no credentials. Without Vibemon's server address in the build, the account, sync and SNS posting features above are shown as not available and send nothing. The **Assistant preview** page shows what an assistant would receive for the scope you pick; it is a preview on your computer only.
 
 The repository still contains the earlier engine (CLI probes, relay, service clients) as library code and bundled helper files. The app in this version does not start or call them.
