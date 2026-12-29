@@ -3,42 +3,78 @@
   "site": "https://updates.vibemon.dev",
   "keep": 3,
   "current": {
-    "version": "0.5.0",
-    "notes": "내 보드가 빈칸 없이 맞물린 박스 보드로 바뀌었어요. 어떤 플러그인을 놓아도 한 화면처럼 어울려요.\n\n- 박스가 틈 없이 화면을 채워요. 플러그인을 넣고 빼거나 창 크기를 바꾸면 남은 박스가 알아서 자리를 메워요.\n- 플러그인 13개를 놓았을 때 보드 길이가 약 40% 짧아졌어요. 한눈에 더 많이 보여요.\n- 색이 강한 플러그인도 지금 고른 앱 색에 맞춰 그려요. 원래 색이 좋으면 플러그인 화면의 \"보드에서의 색\"에서 \"원래 색으로\"를 고르세요.\n- 크기가 보통, 넓게, 크게 세 가지가 됐어요. \"배치 바꾸기\"에서 정해요. 지금 보드의 첫 플러그인은 크게 바뀌어요.\n- 이름, 갱신 시간, 새로고침, 고치기는 박스에 마우스를 올리면 나와요.\n- \"직접 만들기\"는 보드 맨 끝으로 옮겼어요.\n\n순서와 플러그인, 적어 둔 것은 그대로예요.",
-    "pub_date": "2026-12-28T09:21:26Z",
+    "version": "0.6.0",
+    "notes": "혼자 코딩하지 않아도 돼요. 지금 코딩하는 사람에게 인사하고 이야기할 수 있어요.\n\n라이브 코더\n\n- 내 플러그인의 \"라이브 코더\"를 누르면 지금 코딩하는 사람들이 보여요. 손을 흔들어 인사해 보세요.\n- 서로 인사하면 그때부터 이야기할 수 있어요. 휴대폰의 VibeMon에서도 이어서 이야기해요.\n- 둘 다 코딩한 날이 하루씩 쌓여요.\n- 어디에 있다고 보일지는 직접 골라요. 도시, 나라만, 보이지 않기 중에서 고르고 언제든 바꿀 수 있어요. 프로젝트 이름, 대화, 코드는 보이지 않아요.\n- 불편한 사람은 숨기거나 신고할 수 있어요. 상대에게는 알리지 않아요.\n\nClaude에서 물어보기\n\n- \"MCP 연결\"에서 Claude를 연결하면, 자리를 비웠을 때도 휴대폰의 Claude 앱에 \"나를 기다리는 거 있어?\"라고 물어볼 수 있어요.\n- Claude가 알아도 되는 프로젝트는 하나씩 켜요. 처음에는 모두 꺼져 있어요. 언제든 연결을 끊을 수 있어요.\n\n메뉴 막대\n\n- Mac에서는 지금 일하는 세션 수만큼 슬라임이 늘어나요. 다섯 마리까지 나와요.",
+    "pub_date": "2026-12-29T16:57:23Z",
     "platforms": {
       "darwin-aarch64": {
-        "file": "VibeMon_0.5.0_aarch64.app.tar.gz",
-        "sha256": "8d727950f5c2bc99ff580680a53fbd03163083578f812def28ec3011ea84afa4",
-        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnU4Qjl6NUkyMVlNUnRJbUQ1RVpYd2V4bmdSenRGcTY1dDZCYzcxcVdWbmRMYXNwL1pCQmlEcGNNSldrV3pzemV2cjhQME16aU1QY2U2MEhkZHFyK2l5U0cweWFEd2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ4MzE2CWZpbGU6VmliZU1vbi5hcHAudGFyLmd6CXZlcnNpb246MC41LjAKNVdoWVloUGZMTmZxb1dMbm9hYnNnVU1yTXdYV3JHcDhkclVQSEF6R3djZ2wzT3o5QlZMaUtmRzBQcjEzYUJnZy9EVm9tN2lTQVU4UW1xTGxDUFpiRFE9PQo="
+        "file": "VibeMon_0.6.0_aarch64.app.tar.gz",
+        "sha256": "ec86f32d1c7dca2173bba84307fd0c7ebcea623d002bcfc0f9fa0b9434a72649",
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnU4Qjl6NUkyMWVJdjFyR1dFYnJWT1dWREhFOXFlNExDYU1WdEsrNVYyVVdyampIRUpIa01wRUdxWFViSFU3TWdXRFh6aWRqb01QazBYM1JHbXVrWEJiWUtiRlVvMXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTYwNzQwCWZpbGU6VmliZU1vbi5hcHAudGFyLmd6CXZlcnNpb246MC42LjAKcVFjeHY3NWFxcSsvdkNlR0dGWnM2dzRHaGc5cjR0WkRTeWdEZ2RERkdTWnREV0Z6Q0tlWkhDbHRDL0dKbE5JcmhPdU5kSW9uWlZEcnhCMStnZyttQUE9PQo="
       },
       "darwin-x86_64": {
-        "file": "VibeMon_0.5.0_x64.app.tar.gz",
-        "sha256": "e1ba1f148fcf1d495bb7e2abbbf3060131f44ce4f519b2cae7d9da00adc85c3a",
-        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnU4Qjl6NUkyMWJEZUV0eUtlUFB5TzFqVFhVMlA1RUViOFpKektxMHF3TERDRnhWbUlPZUdjMDRaVGZsOVMxeXc4b2xyeEl5RjlDTkcwQjNiU3ZETTFxemJqUnB4T0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ3OTE5CWZpbGU6VmliZU1vbi5hcHAudGFyLmd6CXZlcnNpb246MC41LjAKaXpBWE1UeFNLZ0ttbi9XTDNSbHMvN05kc0N4NGFqaXlUd0xIN0s1QUNuUTJTZHczOC8yV1VlT0RFcXFXUFlSTTRseWdpWUJ0VjlSeHFrVjhTK0FGQVE9PQo="
+        "file": "VibeMon_0.6.0_x64.app.tar.gz",
+        "sha256": "8ccf939e715b411ecd5122cba785685382063d4434d3e5d4011e83c3106875c0",
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnU4Qjl6NUkyMVJuaSt3STExT2hZdDNZYzQ3dHJiemVRVjRuVnFnT2FUaGNBbmhpZ1NJcVFVYzNVTElGbUhXbnFGV210QlBycGh2bWxRZnZGTTFNcFFtdTh3TzVmTWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU5NzU1CWZpbGU6VmliZU1vbi5hcHAudGFyLmd6CXZlcnNpb246MC42LjAKWDNVdXFlWUVOVVc5bjFjZXJPOS8yTExnWTZTbnZJS0Z4aFZlZjJVTXUwaE1PYjJSSkxOL3l2Qjd3cVY5M3Fxa21LQ2xIUndzTTRNUDcyOXAwNEs5Q3c9PQo="
       },
       "windows-x86_64": {
-        "file": "VibeMon_0.5.0_x64-setup.exe",
-        "sha256": "e3bea226ce50a3a4dadf676ff2c7657650d424009812b537521991fea46b1e06",
-        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnU4Qjl6NUkyMVVTb2s0cmNOMW9URXVZbnpZQ1NKK015OFNqVVFkY1RPdWNaeTM4VW9aTG84UDhJY0MvMEtkK2g2VmJXWFNqYUQvK3ZvZkpTc2RjdVFSVndySmUxUWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ5NTc0CWZpbGU6VmliZU1vbl8wLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjAKL3ZzUHFIc1RzU1FuQjFEcEJkQXQvbkZJcVV0VDJjSmk0cURneTFLclJFVzV5bHhFMmZ6MnViUW8zaEZHWXNJY3BrV2o5cHRoMkpPOFBBVmQvNllsQVE9PQo="
+        "file": "VibeMon_0.6.0_x64-setup.exe",
+        "sha256": "d30ae0a9425c65297eb24af582a96830cdb1345ca7fb50e5d0729fba7a1abda1",
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnU4Qjl6NUkyMVJTcUlkMmFuM0JuYVZQYUc5R0JpUjVKdzVMNCtqL0puTXJkZlU2aFVLSmRRUlFubjlyWjBSd29ROWRkYVVxR1Nod0ZYRXB3enJSZVNFRGpWQjBzWVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTYzMzM1CWZpbGU6VmliZU1vbl8wLjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjAKdXZmWFdEMHBtT3BnTEVneWZ4S2FQTWtyVkc1S2tuNXlKSVExYUJZc0cxK25abExlMkd3bEFDeUU4UndUcDRHcFppOUV6ejFuZ0dEL1h1M1FNdFB0QkE9PQo="
       }
     },
     "installers": {
       "darwin-aarch64": {
-        "file": "VibeMon_0.5.0_aarch64.dmg",
-        "sha256": "79ee96b46cdb489ad800138dfb1b918fea2dbcc66e5c39e2322f160baa8d4c1d"
+        "file": "VibeMon_0.6.0_aarch64.dmg",
+        "sha256": "f92547646d0ce62bf6abd8cc4e43a1e5b49e9c65519fac43b25f2edefe7220c3"
       },
       "darwin-x86_64": {
-        "file": "VibeMon_0.5.0_x64.dmg",
-        "sha256": "d8f02dac5ee0984048346432b14f605afb47565bc2badc8cf57cdf2cd637500f"
+        "file": "VibeMon_0.6.0_x64.dmg",
+        "sha256": "5e3d0df1291117d643fed6ed4911888ddde5e034c152f655064a4065640cd99d"
       },
       "windows-x86_64": {
-        "file": "VibeMon_0.5.0_x64-setup.exe",
-        "sha256": "e3bea226ce50a3a4dadf676ff2c7657650d424009812b537521991fea46b1e06"
+        "file": "VibeMon_0.6.0_x64-setup.exe",
+        "sha256": "d30ae0a9425c65297eb24af582a96830cdb1345ca7fb50e5d0729fba7a1abda1"
       }
     }
   },
   "previous": [
+    {
+      "version": "0.5.0",
+      "notes": "내 보드가 빈칸 없이 맞물린 박스 보드로 바뀌었어요. 어떤 플러그인을 놓아도 한 화면처럼 어울려요.\n\n- 박스가 틈 없이 화면을 채워요. 플러그인을 넣고 빼거나 창 크기를 바꾸면 남은 박스가 알아서 자리를 메워요.\n- 플러그인 13개를 놓았을 때 보드 길이가 약 40% 짧아졌어요. 한눈에 더 많이 보여요.\n- 색이 강한 플러그인도 지금 고른 앱 색에 맞춰 그려요. 원래 색이 좋으면 플러그인 화면의 \"보드에서의 색\"에서 \"원래 색으로\"를 고르세요.\n- 크기가 보통, 넓게, 크게 세 가지가 됐어요. \"배치 바꾸기\"에서 정해요. 지금 보드의 첫 플러그인은 크게 바뀌어요.\n- 이름, 갱신 시간, 새로고침, 고치기는 박스에 마우스를 올리면 나와요.\n- \"직접 만들기\"는 보드 맨 끝으로 옮겼어요.\n\n순서와 플러그인, 적어 둔 것은 그대로예요.",
+      "pub_date": "2026-12-28T09:21:26Z",
+      "platforms": {
+        "darwin-aarch64": {
+          "file": "VibeMon_0.5.0_aarch64.app.tar.gz",
+          "sha256": "8d727950f5c2bc99ff580680a53fbd03163083578f812def28ec3011ea84afa4",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnU4Qjl6NUkyMVlNUnRJbUQ1RVpYd2V4bmdSenRGcTY1dDZCYzcxcVdWbmRMYXNwL1pCQmlEcGNNSldrV3pzemV2cjhQME16aU1QY2U2MEhkZHFyK2l5U0cweWFEd2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ4MzE2CWZpbGU6VmliZU1vbi5hcHAudGFyLmd6CXZlcnNpb246MC41LjAKNVdoWVloUGZMTmZxb1dMbm9hYnNnVU1yTXdYV3JHcDhkclVQSEF6R3djZ2wzT3o5QlZMaUtmRzBQcjEzYUJnZy9EVm9tN2lTQVU4UW1xTGxDUFpiRFE9PQo="
+        },
+        "darwin-x86_64": {
+          "file": "VibeMon_0.5.0_x64.app.tar.gz",
+          "sha256": "e1ba1f148fcf1d495bb7e2abbbf3060131f44ce4f519b2cae7d9da00adc85c3a",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnU4Qjl6NUkyMWJEZUV0eUtlUFB5TzFqVFhVMlA1RUViOFpKektxMHF3TERDRnhWbUlPZUdjMDRaVGZsOVMxeXc4b2xyeEl5RjlDTkcwQjNiU3ZETTFxemJqUnB4T0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ3OTE5CWZpbGU6VmliZU1vbi5hcHAudGFyLmd6CXZlcnNpb246MC41LjAKaXpBWE1UeFNLZ0ttbi9XTDNSbHMvN05kc0N4NGFqaXlUd0xIN0s1QUNuUTJTZHczOC8yV1VlT0RFcXFXUFlSTTRseWdpWUJ0VjlSeHFrVjhTK0FGQVE9PQo="
+        },
+        "windows-x86_64": {
+          "file": "VibeMon_0.5.0_x64-setup.exe",
+          "sha256": "e3bea226ce50a3a4dadf676ff2c7657650d424009812b537521991fea46b1e06",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnU4Qjl6NUkyMVVTb2s0cmNOMW9URXVZbnpZQ1NKK015OFNqVVFkY1RPdWNaeTM4VW9aTG84UDhJY0MvMEtkK2g2VmJXWFNqYUQvK3ZvZkpTc2RjdVFSVndySmUxUWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ5NTc0CWZpbGU6VmliZU1vbl8wLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjAKL3ZzUHFIc1RzU1FuQjFEcEJkQXQvbkZJcVV0VDJjSmk0cURneTFLclJFVzV5bHhFMmZ6MnViUW8zaEZHWXNJY3BrV2o5cHRoMkpPOFBBVmQvNllsQVE9PQo="
+        }
+      },
+      "installers": {
+        "darwin-aarch64": {
+          "file": "VibeMon_0.5.0_aarch64.dmg",
+          "sha256": "79ee96b46cdb489ad800138dfb1b918fea2dbcc66e5c39e2322f160baa8d4c1d"
+        },
+        "darwin-x86_64": {
+          "file": "VibeMon_0.5.0_x64.dmg",
+          "sha256": "d8f02dac5ee0984048346432b14f605afb47565bc2badc8cf57cdf2cd637500f"
+        },
+        "windows-x86_64": {
+          "file": "VibeMon_0.5.0_x64-setup.exe",
+          "sha256": "e3bea226ce50a3a4dadf676ff2c7657650d424009812b537521991fea46b1e06"
+        }
+      }
+    },
     {
       "version": "0.4.1",
       "notes": "휴대폰에서 Apple로 가입한 계정으로도 컴퓨터에서 로그인할 수 있어요.\n\n- 첫 화면에서 \"Apple로 계속하기\"를 누르면 숫자 여섯 자리가 나와요. 그 숫자를 휴대폰의 VibeMon에 입력하면 이 컴퓨터가 로그인돼요.\n- 숫자는 5분 동안 한 번만 쓸 수 있고, 휴대폰에서 거절하면 바로 못 쓰게 돼요.\n- 휴대폰에서 이 컴퓨터를 뺐을 때, 왜 연결되지 않는지와 다시 잇는 방법을 알려 줘요.",
@@ -72,42 +108,6 @@
         "windows-x86_64": {
           "file": "VibeMon_0.4.1_x64-setup.exe",
           "sha256": "75caa4c56a008197260b511352b02bd6525492e1cf41483d047b8e2ac9092636"
-        }
-      }
-    },
-    {
-      "version": "0.4.0",
-      "notes": "마켓에 플러그인 25개가 새로 들어왔어요. 대부분 카드를 누르면 전체 화면으로 열리고, 거기서 적거나 고른 것은 그대로 남아요.\n\n새 플러그인\n\n- 놓치지 않기: 하다 만 일, 지금 도는 AI 한눈에, 자리 비운 사이, 오늘 조종석\n- 알리기: “어제 한 일, 오늘 할 일”, 고객 청구서, 첫 회원 10명\n- 돌아보기: 올해 결산, 성장 보고서, 오늘의 일기, 작업 달력, AI가 둔해졌나, 생활기록부, 날짜별 실패 지도, 세션이 몰린 때\n- 아끼기: 자꾸 하는 말을 규칙으로, 구독값 뽑았나\n- 재미: 일하면 크는 펫, 운동 기록처럼, 자라는 왕국, 작업 신문, 작업 영수증, 게임 캐릭터 시트, 픽셀 사무실, 바이브 빌딩\n\n마켓에서 고르기\n\n- 설치하기 전에 내 기록으로 그린 전체 화면을 먼저 볼 수 있어요. 거기서 적어 본 것은 보드에 놓을 때 함께 가요.\n- 전체 목록이 놓치지 않기, 알리기, 돌아보기처럼 쓸모에 따라 나뉘어 보여요.\n- 보드에 놓은 뒤에는 플러그인마다 휴대폰에서도 열지, 지난날을 남길지, 세션에 일을 보내기 전에 물어볼지 정할 수 있어요.\n- \"대화로 고치기\"를 누르면 내 것으로 복사해서 고쳐요. 적어 둔 것도 따라가요.\n\n그 밖에\n\n- 숫자는 모두 이 컴퓨터의 기록에서 세요. 새 플러그인을 보는 데는 AI를 쓰지 않아요. 세션에 일을 맡기는 버튼은 누르고 허락했을 때만 보내요.\n- 내가 AI에게 한 말을 보여 주는 \"자꾸 하는 말을 규칙으로\"는 이 컴퓨터에서만 열려요.\n- 마켓 위쪽 알림의 버튼을 눌러도 아무 일이 없던 문제를 고쳤어요.\n- 직접 만든 앱을 점검할 때 바뀐 폭으로 다시 그려지기 전에 글자를 재던 문제를 고쳤어요.",
-      "pub_date": "2026-12-27T09:56:33Z",
-      "platforms": {
-        "darwin-aarch64": {
-          "file": "VibeMon_0.4.0_aarch64.app.tar.gz",
-          "sha256": "742215d475faaab0b7869dac0db67150741f4aaa424cc86071a38e1bb79ade01",
-          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnU4Qjl6NUkyMVFQandwNjhrWE5lMVBEQmlSU3ZPTjY2c1NrODk0eUFXWHFpQTBrdzVaaWtKcDFxQkhUT3VRRzBqZVFHRFRVSzA2Y2hoM3ZEU2dFdHNwUjA2YkNCUWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzYzNzMyCWZpbGU6VmliZU1vbi5hcHAudGFyLmd6CXZlcnNpb246MC40LjAKWW5sNzA1TUcrUlRHQnJraGg0OG1YWnNjSmw3Mmw5TG0vTThRNXVmbVNKQ2hJNDA3cFBxRVlCRFNvSjRTYVNwbGNUYnpzcnh5eWZremkxMkRCdUF1QkE9PQo="
-        },
-        "darwin-x86_64": {
-          "file": "VibeMon_0.4.0_x64.app.tar.gz",
-          "sha256": "aa3b1a0298657ef8da23c724ae6de0702acf24bb9bcb07d906b8aa729494731f",
-          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnU4Qjl6NUkyMVpjNUk0NW1HY2UxRkkybEhoc1o3eWxaa1J3c2QyMXdYOUhNajJHRXREV2l5ZFRRYStjb1p1QlNZNktkKzUwWlpIcnk2Q2ZBUDhoNy92T3VTVVhxT3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzYzMzI4CWZpbGU6VmliZU1vbi5hcHAudGFyLmd6CXZlcnNpb246MC40LjAKdU83cTFjbXpyN1RmN3ovWG5lQW5ZbEtNOXkwbmZpeml3eG1ocDczYUtIWllVS1kvTFM4LzNJUlBtZmhDeXJVQzdaZWxrNGFFUEgwaHJKSWtrem9PQ0E9PQo="
-        },
-        "windows-x86_64": {
-          "file": "VibeMon_0.4.0_x64-setup.exe",
-          "sha256": "5ea5392092ac6416b8a9a88fe2f5b3d0045d6c4cb2e0043bd07fb6d1b3c70fe7",
-          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnU4Qjl6NUkyMWNGaWZJUFZtNWw2ZFFQZ2VFY0hMeVl1aVNSUmp5aGpLVG5RK2VhRFNPNlN5enVCNFNBN2Rka3VPZnhCRk9Jd1Q4cS9IWEEraUVrUEtMZlJuci8xTXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzY1MjQwCWZpbGU6VmliZU1vbl8wLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjAKc2dtQkdsY1FYWkV3dmM0ZDdPTTRORnBmT2VISE1ZenpUcFV5MVVMZlgwR0VCZHFORk5XMkphcVhzWEFTcW9rU05mY20zc0hVYmhsZnR3a1ZjL3RlQUE9PQo="
-        }
-      },
-      "installers": {
-        "darwin-aarch64": {
-          "file": "VibeMon_0.4.0_aarch64.dmg",
-          "sha256": "d0b2805a9df6786720e168613a7e5042f96b9fd58cff1c2b6c5799f6f8a0e135"
-        },
-        "darwin-x86_64": {
-          "file": "VibeMon_0.4.0_x64.dmg",
-          "sha256": "ffb4601a37864e80e9ebdc456a99088ac14eb8c9cea021d32b3f27e4e3e9eb26"
-        },
-        "windows-x86_64": {
-          "file": "VibeMon_0.4.0_x64-setup.exe",
-          "sha256": "5ea5392092ac6416b8a9a88fe2f5b3d0045d6c4cb2e0043bd07fb6d1b3c70fe7"
         }
       }
     }
