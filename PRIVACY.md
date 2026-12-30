@@ -116,7 +116,11 @@ With the same two conditions, the week of each product you chose for posts is se
 
 **Social accounts** links an X or Threads account through Tellscene, a posting service run by the same company. You sign in to X or Threads in your browser. The account's token is stored at Tellscene. The Vibemon server and this app never receive it; they keep only the handle and the connection state.
 
-A post is sent only after you open **Review before posting**, turn on **I'm ready to post this.** and press **Approve and post** or **Approve and schedule**. The app then sends that text, the channel, a request id and an optional time to the Vibemon server, which passes them to Tellscene for posting. Images are not posted. A scheduled post can be cancelled until it goes out, and **Disconnect** cancels that account's scheduled posts. **Open in Threads** and **Open in X** need no account. They open the service's own writing page in your browser with the text filled in, and you post it there. The other places open their own writing page, and the text goes to your clipboard. **Find someone** opens the place's own search page in your browser with the words shown on the button. Vibemon does not see what you find, whether a post went up or how it did; it only keeps what you tell it.
+A post is sent only after you open **Review before posting**, turn on the switch that says you reviewed the account, the text, the picture if there is one, and the time, and press **Approve and post** or **Approve and schedule**. The app then sends that text, the channel, a request id and an optional time to the Vibemon server, which passes them to Tellscene for posting. If the post has a title picture and the account takes pictures, **Review before posting** shows it and the app sends it too: the picture and one line of text that says what is on it (the project name and the draft title). The Vibemon server keeps the picture only until the post is out, refused or cancelled. A post you added no picture to sends none. A scheduled post can be cancelled until it goes out, and **Disconnect** cancels that account's scheduled posts.
+
+One day and seven days after a post sent this way went up, the Vibemon server asks Tellscene once for its numbers (views, likes, replies, reposts, quotes and shares, as far as the network gives them), keeps them with the post and shows them to you. They are not read for posts you made on the network's own page.
+
+**Open in Threads** and **Open in X** need no account. They open the service's own writing page in your browser with the text filled in, and you post it there. The other places open their own writing page, and the text goes to your clipboard. **Find someone** opens the place's own search page in your browser with the words shown on the button. For posts you make on those pages, Vibemon does not see what you find, whether a post went up or how it did; it only keeps what you tell it.
 
 Other data leaves only when you act:
 
@@ -141,7 +145,7 @@ While you appear, they see your name, that place, the coding tool you use and wh
 
 Nobody can write to you before you greeted each other. What you write to someone goes to the Vibemon server, which keeps it so that both of you can read it, and to that person. It is not encrypted end to end. The server also keeps on which days both of you coded since you met, and shows that number to the two of you. A notice on a phone never holds what was written.
 
-**Leave** ends a conversation for you. **Hide** makes the two of you invisible to each other. **Report** also hides, and keeps the last 20 messages of the person you reported for us to look at. The other one gets no notice of any of these; after you leave, they can write again only once you have both said hello again. The app asks the server for the list and for new messages while that page is open, and about once a minute for new greetings while **Live coders** is on your board and the window is visible.
+**Leave** ends a conversation for you. **Hide** makes the two of you invisible to each other. **Report** also hides, and keeps the last 20 messages of the person you reported for us to look at. The other one gets no notice of any of these; after you leave, they can write again only once you have both said hello again. The app asks the server for the list and for new messages while that page is open. So that the sidebar can show a new greeting, it also asks for the list once after it starts, and then about once a minute while others can see you or **Live coders** is on your board. It asks only while the window is visible. If you never chose to appear and the card is not on your board, it stops after that first time.
 
 ## What Claude can read
 
@@ -151,6 +155,6 @@ Every project starts off. Claude gets only the ones you turn on, while connectin
 
 ## Not in this build
 
-Post statistics, image posts and uploading a plugin to the market are shown as not connected. They do nothing, send nothing, and store no credentials. Without Vibemon's server address in the build, the account, sync, SNS posting, live coder and Claude features above are shown as not available and send nothing. A build you make from this source has no such address: it opens without signing in, never looks for updates, reports no errors and keeps everything on your computer.
+Uploading a plugin to the market is shown as not connected. It does nothing, sends nothing, and stores no credentials. Without Vibemon's server address in the build, the account, sync, SNS posting, live coder and Claude features above are shown as not available and send nothing. A build you make from this source has no such address: it opens without signing in, never looks for updates, reports no errors and keeps everything on your computer.
 
 The repository still contains the earlier engine (CLI probes, relay, service clients) as library code and bundled helper files. The app in this version does not start or call them.
