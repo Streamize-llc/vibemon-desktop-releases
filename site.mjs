@@ -37,6 +37,14 @@ function entry(e, where) {
   if (!e || typeof e !== 'object') fail(`${where}: missing release`)
   if (!plain(e.version)) fail(`${where}: version must be X.Y.Z`)
   if (typeof e.notes !== 'string' || e.notes.length > 8000) fail(`${where}: notes`)
+  if (e.words !== undefined) {
+    const all = Object.entries(e.words ?? {})
+    const line = (l) => typeof l === 'string' && l.trim() && l.length <= 160
+    if (!all.length || all.length > 8) fail(`${where}: words`)
+    for (const [lang, lines] of all)
+      if (!/^[a-z]{2}$/.test(lang) || !Array.isArray(lines) || !lines.length || lines.length > 4 || !lines.every(line))
+        fail(`${where}: words for ${lang} must be one to four short lines`)
+  }
   if (Number.isNaN(Date.parse(e.pub_date))) fail(`${where}: pub_date`)
   for (const p of PLATFORMS) {
     const x = e.platforms?.[p]
@@ -94,6 +102,7 @@ export function feed(state) {
   return {
     version: c.version,
     notes: c.notes,
+    ...(c.words ? { words: c.words } : {}),
     pub_date: c.pub_date,
     platforms: Object.fromEntries(
       PLATFORMS.map((p) => [
