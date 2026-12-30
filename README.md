@@ -6,9 +6,9 @@
 
 ### You ship. Vibemon drafts the post.
 
-A menu bar app for indie developers who build in public with **Claude Code** and **Codex**.<br>
-Once a day your own Claude Code or Codex reads the week's work, picks what a stranger<br>
-would care about and has an **X** and **Threads** draft waiting. Read it, press Post.
+An open-source board and menu bar app for people who build with **Claude Code** and **Codex**.<br>
+It shows which session is waiting for you, has your own AI turn the week's work into<br>
+**X** and **Threads** drafts, and lets you add any box you can describe in a sentence.
 
 <p>
 <img src="https://img.shields.io/badge/macOS_13%2B-211E19?style=for-the-badge" alt="macOS 13 or later">
@@ -18,7 +18,7 @@ would care about and has an **X** and **Threads** draft waiting. Read it, press 
 <br>
 <img src="https://img.shields.io/badge/written_by_your_own_AI-FFDA61?style=for-the-badge" alt="Written by your own Claude Code or Codex">
 <img src="https://img.shields.io/badge/nothing_posts_without_you-FFDA61?style=for-the-badge" alt="Nothing is posted without you">
-<img src="https://img.shields.io/badge/no_hooks_%C2%B7_no_plugins-FFDA61?style=for-the-badge" alt="No hooks and no plugins">
+<img src="https://img.shields.io/badge/Apache--2.0-FFDA61?style=for-the-badge" alt="Open source under the Apache License 2.0">
 </p>
 
 **[Download](https://updates.vibemon.dev)** · [Release notes](https://github.com/Streamize-llc/vibemon-desktop-releases/releases) · [How it works](#how-it-knows-you-shipped) · [Privacy](#privacy-at-a-glance) · [FAQ](#faq) · [한국어](docs/README.ko.md)
@@ -44,7 +44,24 @@ Your agents already wrote it all down. Vibemon has it read, tells you when there
 - **It starts from what happened.** Every draft names the work it was written from, and a number that is not in that work is thrown away. Change the tone or have it written again.
 - **A little each week.** One post, one answer to somebody who has the problem, one look at the replies. Then the product is done for the week, and a quiet week is fine.
 - **You stay in charge.** Nothing is posted without you. One click opens X or Threads with the text filled in, and you press Post there.
-- **No new habit.** No plugin, no hook, no prompt to remember. Keep coding the way you do.
+- **No new habit.** No hook to install and no prompt to remember. Keep coding the way you do.
+
+## Your board
+
+<img src="docs/readme/board.png" width="100%" alt="My board: this week's posts, a session waiting for approval, work time by project, a draft, the allowance left in Claude Code and Codex, and the steps to a launch">
+
+The first screen is a board of boxes that you choose, and every number on it is counted on your computer.
+
+- **Who is waiting for you.** The session that needs an approval, asked a question or finished while you were away, over every open Claude Code and Codex window.
+- **Pick more from the market.** More than 25 boxes: unfinished work, work time by project, allowance left, a launch checklist, yesterday's stand-up note, a client invoice, a pixel office where your agents sit. Each opens as a full screen, and you see it with your own records before you add it.
+- **Make your own.** Say what you want to see. Your Claude Code or Codex draws it, looks at the picture and fixes it. You can do it in the app, or switch on a command and type `/vibemon-plugin` in Claude Code or `$vibemon-plugin` in Codex. The drawing uses a made-up week, never your records, and a finished box runs in a closed frame without network access.
+- **On your phone too.** Switch on sync for a project and its board, posts and waiting sessions show in the VibeMon app for iPhone and Android.
+
+## You are not coding alone
+
+<img src="docs/readme/near.png" width="100%" alt="Live coders: people who are coding now, with the city they chose to show, and a talk with one of them">
+
+**Live coders** shows who is coding right now. Wave at somebody, and once they wave back you can talk, on the computer or on the phone. You choose whether others see your city, only your country or nothing. Nobody ever sees a project, a session or any code.
 
 ## From session to post
 
@@ -136,7 +153,7 @@ The full list is in [PRIVACY.md](PRIVACY.md).
 | **macOS 13+** (Apple Silicon and Intel) | `.dmg` | Signed with Developer ID and notarized by Apple |
 | **Windows 10 and 11** (x64) | `-setup.exe` | Installs for the current user, no admin rights. Windows may warn once: **More info → Run anyway** |
 
-Get them from **[updates.vibemon.dev](https://updates.vibemon.dev)** once the first public build is out. After that, Vibemon checks for a signed update about every six hours, downloads it in the background and installs it when you restart or quit. Updates can be turned off in **Settings → Update**.
+Get them from **[updates.vibemon.dev](https://updates.vibemon.dev)**. After that, Vibemon checks for a signed update about every six hours, downloads it in the background and installs it when you restart or quit. Updates can be turned off in **Settings → Update**.
 
 ## FAQ
 
@@ -179,7 +196,7 @@ Only after you agree. Then the Claude Code or Codex already on your computer rea
 <details>
 <summary><b>Will it change my Claude Code or Codex setup?</b></summary>
 
-No. It adds no hooks, changes no settings and approves nothing on their behalf. It only reads what they already write.
+Not unless you ask it to. It adds no hooks and approves nothing on their behalf; it reads what they already write. One switch, **Make plugins in Claude Code or Codex**, is off at first. Turning it on adds one command and one entry named `vibemon-plugin` to those tools, and turning it off takes both out again.
 </details>
 
 <details>
@@ -195,9 +212,9 @@ English and Korean. It follows your system language until you pick one in Settin
 </details>
 
 <details>
-<summary><b>Why isn't the source open?</b></summary>
+<summary><b>What is open source and what isn't?</b></summary>
 
-Vibemon is a closed-source product. The macOS app is signed and notarized by Apple, every update is checked against Vibemon's signing key before it installs, everything the app reads, keeps and sends is listed in [PRIVACY.md](PRIVACY.md), and it adds nothing to the tools it reads.
+The whole desktop app is, under the Apache License 2.0, at [Streamize-llc/vibemon](https://github.com/Streamize-llc/vibemon): how it reads sessions, what it masks, what it keeps and every request it sends. An app that reads your coding sessions should let you check that. The server behind accounts, sync, teams and live coders and the phone app are not in the repository. A build of your own runs without them. The name and the slime are kept for the official app.
 </details>
 
 <details>
@@ -208,7 +225,7 @@ Post statistics, image posts and uploading a plugin to the market appear in the 
 
 ## License
 
-All rights reserved. Vibemon is not open source.
+The code is open source under the [Apache License 2.0](https://github.com/Streamize-llc/vibemon/blob/main/LICENSE). The Vibemon name, the slime, the icons and the pictures are not part of it: see [what you may do with them](https://github.com/Streamize-llc/vibemon/blob/main/TRADEMARKS.md).
 
 <div align="center">
 <br>

@@ -1,6 +1,6 @@
 # What Vibemon reads, stores and sends
 
-This describes the desktop client in this repository, version 0.3. You sign in with a Vibemon account before you use it; signing in by itself reads no records and sends none. It reads coding-session files that are already on your computer and keeps a masked summary of the projects you choose. Official builds check for updates and report errors as described under **What leaves the app**. Looking for ideas, account sync and publishing are each off until you turn them on.
+This describes the desktop client in this repository, version 0.7. You sign in with a Vibemon account before you use an official build; signing in by itself reads no records and sends none. It reads coding-session files that are already on your computer and keeps a masked summary of the projects you choose. Official builds check for updates and report errors as described under **What leaves the app**. Looking for ideas, account sync and publishing are each off until you turn them on.
 
 ## What it reads
 
@@ -151,6 +151,6 @@ Every project starts off. Claude gets only the ones you turn on, while connectin
 
 ## Not in this build
 
-Post statistics, image posts and uploading a plugin to the market are shown as not connected. They do nothing, send nothing, and store no credentials. Without Vibemon's server address in the build, the account, sync, SNS posting, live coder and Claude features above are shown as not available and send nothing.
+Post statistics, image posts and uploading a plugin to the market are shown as not connected. They do nothing, send nothing, and store no credentials. Without Vibemon's server address in the build, the account, sync, SNS posting, live coder and Claude features above are shown as not available and send nothing. A build you make from this source has no such address: it opens without signing in, never looks for updates, reports no errors and keeps everything on your computer.
 
 The repository still contains the earlier engine (CLI probes, relay, service clients) as library code and bundled helper files. The app in this version does not start or call them.

@@ -6,9 +6,9 @@
 
 ### 만들기만 하세요. 올릴 글은 Vibemon이 써 둬요.
 
-**Claude Code**·**Codex**로 만들면서 작업을 알려야 하는 인디·1인 개발자를 위한 메뉴 막대 앱이에요.<br>
-내 Claude Code나 Codex가 하루 한 번 일주일 치 작업을 읽고, 바깥 사람이 관심 가질 만한 것만 골라<br>
-**X**·**Threads** 초안을 써 둬요. 읽어 보고 게시만 누르면 돼요.
+**Claude Code**·**Codex**로 만드는 사람을 위한 오픈소스 보드이자 메뉴 막대 앱이에요.<br>
+어느 세션이 나를 기다리는지 보여 주고, 일주일 치 작업을 내 AI가 **X**·**Threads** 초안으로 써 둬요.<br>
+보고 싶은 게 더 있으면 한 줄로 말해서 내 박스를 만들어요.
 
 <p>
 <img src="https://img.shields.io/badge/macOS_13%2B-211E19?style=for-the-badge" alt="macOS 13 이상">
@@ -18,7 +18,7 @@
 <br>
 <img src="https://img.shields.io/badge/%EA%B8%80%EC%9D%80_%EB%82%B4_AI%EA%B0%80-FFDA61?style=for-the-badge" alt="글은 내 Claude Code나 Codex가">
 <img src="https://img.shields.io/badge/%EA%B2%8C%EC%8B%9C%EB%8A%94_%EB%82%B4%EA%B0%80_%EC%A7%81%EC%A0%91-FFDA61?style=for-the-badge" alt="게시는 내가 직접">
-<img src="https://img.shields.io/badge/%ED%9B%85%C2%B7%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8_%EC%97%86%EC%9D%B4-FFDA61?style=for-the-badge" alt="훅·플러그인 없이">
+<img src="https://img.shields.io/badge/%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4_Apache--2.0-FFDA61?style=for-the-badge" alt="오픈소스, Apache License 2.0">
 </p>
 
 **[내려받기](https://updates.vibemon.dev)** · [바뀐 점](https://github.com/Streamize-llc/vibemon-desktop-releases/releases) · [동작 방식](#올릴-거리를-어떻게-알아채나요) · [개인정보](#개인정보-한눈에) · [자주 묻는 질문](#자주-묻는-질문) · [English](../README.md)
@@ -44,7 +44,24 @@
 - **한 일에서 시작해요.** 초안마다 어떤 작업을 보고 썼는지 보여 주고, 기록에 없는 숫자가 든 글은 버려요. 말투를 바꾸거나 다시 쓰게 할 수 있어요.
 - **한 주에 조금만 해요.** 글 하나 올리고, 같은 문제를 겪는 한 사람에게 답하고, 달린 답글을 봐요. 그러면 그 제품은 이번 주 끝이에요. 쉬는 주가 있어도 괜찮아요.
 - **게시는 내가 해요.** 내가 누르지 않으면 아무것도 올라가지 않아요. 한 번 누르면 글이 채워진 X·Threads 글쓰기 창이 열리고, 게시는 거기서 직접 눌러요.
-- **새 습관이 필요 없어요.** 플러그인도, 훅도, 기억해야 할 명령도 없어요. 하던 대로 코딩하면 돼요.
+- **새 습관이 필요 없어요.** 설치할 훅도, 기억해야 할 명령도 없어요. 하던 대로 코딩하면 돼요.
+
+## 내 보드
+
+<img src="readme/ko/board.png" width="100%" alt="내 보드: 이번 주에 올릴 글, 승인을 기다리는 세션, 프로젝트별 작업 시간, 초안, Claude Code와 Codex의 남은 한도, 출시까지 남은 단계">
+
+첫 화면은 내가 고른 박스로 채우는 보드예요. 숫자는 모두 이 컴퓨터에서 세요.
+
+- **누가 나를 기다리나.** 열려 있는 모든 Claude Code·Codex 창에서 승인이 필요하거나, 질문했거나, 자리를 비운 사이 끝난 세션을 보여 줘요.
+- **마켓에서 더 골라요.** 하다 만 일, 프로젝트별 작업 시간, 남은 한도, 출시까지 할 일, 어제 한 일 정리, 고객 청구서, 에이전트들이 앉아 있는 픽셀 사무실까지 25개가 넘어요. 누르면 전체 화면으로 열리고, 놓기 전에 내 기록으로 먼저 볼 수 있어요.
+- **직접 만들어요.** 보고 싶은 것을 말하면 내 Claude Code나 Codex가 그리고, 그림을 보고 고쳐요. 앱에서 해도 되고, 명령을 켜 두면 Claude Code에서 `/vibemon-plugin`, Codex에서 `$vibemon-plugin`으로도 만들어요. 그릴 때는 지어낸 예시만 쓰고 내 기록은 보여 주지 않아요. 만든 박스는 인터넷이 막힌 틀 안에서만 돌아요.
+- **휴대폰에서도 봐요.** 프로젝트의 동기화를 켜면 보드와 글, 기다리는 세션이 iPhone·Android의 VibeMon 앱에도 보여요.
+
+## 혼자 코딩하지 않아요
+
+<img src="readme/ko/near.png" width="100%" alt="라이브 코더: 지금 코딩하는 사람들과 각자 보이기로 고른 도시, 그중 한 사람과 나눈 이야기">
+
+**라이브 코더**에는 지금 코딩하는 사람들이 보여요. 손을 흔들어 인사하고, 상대도 인사하면 그때부터 컴퓨터나 휴대폰에서 이야기해요. 도시까지, 나라만, 보이지 않기 중에서 내가 골라요. 프로젝트, 세션, 코드는 누구에게도 보이지 않아요.
 
 ## 세션에서 게시물까지
 
@@ -136,7 +153,7 @@ X(280자)와 Threads(500자)에 바로 올릴 수 있는 글과, 같이 올리�
 | **macOS 13 이상** (Apple Silicon, Intel) | `.dmg` | Developer ID 서명 + Apple 공증 |
 | **Windows 10, 11** (x64) | `-setup.exe` | 현재 사용자에게만 설치, 관리자 권한 불필요. 처음에 경고가 한 번 뜨면 **추가 정보 → 실행** |
 
-첫 공개 빌드가 나오면 [**updates.vibemon.dev**](https://updates.vibemon.dev)에서 받을 수 있어요. 그 뒤로는 6시간쯤마다 서명된 업데이트를 확인하고, 뒤에서 받아 두었다가 다시 시작하거나 종료할 때 설치해요. 환경설정 → 업데이트에서 끌 수 있어요.
+[**updates.vibemon.dev**](https://updates.vibemon.dev)에서 받아요. 그 뒤로는 6시간쯤마다 서명된 업데이트를 확인하고, 뒤에서 받아 두었다가 다시 시작하거나 종료할 때 설치해요. 환경설정 → 업데이트에서 끌 수 있어요.
 
 ## 자주 묻는 질문
 
@@ -179,7 +196,7 @@ X(280자)와 Threads(500자)에 바로 올릴 수 있는 글과, 같이 올리�
 <details>
 <summary><b>Claude Code·Codex 설정을 바꾸나요?</b></summary>
 
-아니요. 훅을 추가하지도, 설정을 바꾸지도, 대신 승인하지도 않아요. 그 도구들이 원래 남기는 것을 읽기만 해요.
+내가 켜지 않는 한 바꾸지 않아요. 훅을 추가하지도, 대신 승인하지도 않고, 그 도구들이 원래 남기는 것을 읽기만 해요. 스위치 하나, **Claude Code나 Codex에서 플러그인 만들기**는 처음에 꺼져 있어요. 켜면 그 도구에 명령 하나와 `vibemon-plugin`이라는 연결 하나가 생기고, 끄면 둘 다 사라져요.
 </details>
 
 <details>
@@ -195,9 +212,9 @@ X(280자)와 Threads(500자)에 바로 올릴 수 있는 글과, 같이 올리�
 </details>
 
 <details>
-<summary><b>소스는 왜 공개하지 않나요?</b></summary>
+<summary><b>어디까지 오픈소스인가요?</b></summary>
 
-Vibemon은 소스를 공개하지 않는 제품이에요. macOS 앱은 서명하고 Apple 공증을 받고, 모든 업데이트는 설치 전에 Vibemon 서명 키로 확인해요. 무엇을 읽고 남기고 보내는지는 [PRIVACY.md](../PRIVACY.md)에 다 적혀 있고, 읽는 도구에는 아무것도 덧붙이지 않아요.
+데스크톱 앱 전부예요. Apache License 2.0으로 [Streamize-llc/vibemon](https://github.com/Streamize-llc/vibemon)에 있어요. 세션을 어떻게 읽고, 무엇을 가리고, 무엇을 남기고 보내는지 모두 확인할 수 있어요. 내 코딩 세션을 읽는 앱이라면 그래야 한다고 생각해요. 계정·동기화·팀·라이브 코더를 맡는 서버와 휴대폰 앱은 저장소에 없고, 직접 빌드한 앱은 그것 없이 돌아가요. 이름과 슬라임은 공식 앱에만 써요.
 </details>
 
 <details>
@@ -208,7 +225,7 @@ Vibemon은 소스를 공개하지 않는 제품이에요. macOS 앱은 서명하
 
 ## 라이선스
 
-모든 권리 보유. Vibemon은 오픈소스가 아니에요.
+코드는 [Apache License 2.0](https://github.com/Streamize-llc/vibemon/blob/main/LICENSE) 오픈소스예요. Vibemon 이름, 슬라임, 아이콘, 그림은 여기에 들지 않아요. [쓸 수 있는 범위](https://github.com/Streamize-llc/vibemon/blob/main/TRADEMARKS.md)를 확인하세요.
 
 <div align="center">
 <br>
