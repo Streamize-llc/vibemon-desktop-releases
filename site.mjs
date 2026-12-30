@@ -137,7 +137,7 @@ export function page(states, repo) {
       return `<section><h2>${E(s.channel)} · ${E(c.version)}</h2><ul>${links}</ul><pre>${E(c.notes)}</pre></section>`
     })
     .join('')
-  return `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vibemon 데스크톱 다운로드</title><style>body{font:15px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;color:#1d1a14;background:#fffdf8}code{font-size:11px;color:#6b6457;word-break:break-all}pre{white-space:pre-wrap;background:#f5f1e8;padding:12px;border-radius:8px}</style></head><body><h1>Vibemon 데스크톱</h1><p>설치한 뒤에는 앱이 이 사이트에서 서명된 업데이트를 받아요.</p>${rows || '<p>아직 공개한 버전이 없어요.</p>'}</body></html>\n`
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Download Vibemon for Mac and Windows</title><style>body{font:15px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;color:#1d1a14;background:#fffdf8}code{font-size:11px;color:#6b6457;word-break:break-all}pre{white-space:pre-wrap;background:#f5f1e8;padding:12px;border-radius:8px}</style></head><body><h1>Vibemon for Mac and Windows</h1><p>Once it is installed, the app gets its signed updates from this site.</p>${rows || '<p>No version is out yet.</p>'}</body></html>\n`
 }
 
 const sha256 = (file) => createHash('sha256').update(readFileSync(file)).digest('hex')
