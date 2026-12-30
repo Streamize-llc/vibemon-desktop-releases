@@ -131,8 +131,24 @@ Other data leaves only when you act:
 
 If you create or join a team, the people in it see your name and, for each project you turn on for that team, its name, the titles of sessions that work or wait, how long they wait, and when the project last moved. For a product you tell people about, they also see one word for where it stands this week (a post is ready, one answer left, done), never the post, its title or its address. Every project starts off for every team. Turning one on also sets it to sync, because a team sees only what syncs. The team's board stores which plugins it shows; for a plugin you made it stores a still picture counted from the projects that team may see, marked as yours. Turning a project off, leaving, or being removed takes your part away. Nobody in a team sees conversations, code, file names or your own board. Creating a team sends its name; joining sends the invite code. Until the Vibemon server offers teams, the app shows them as not connected and sends only the question whether they exist.
 
+## What other coders see
+
+**Live coders** lists people who code now, so that you can greet them and talk. Other people see you there only after you choose how to appear: with your city, with your country only, or not at all. The city is the one of the time zone you pick. Your location is never asked for.
+
+While you appear, they see your name, that place, the coding tool you use and when it last worked. That time comes from the number of working sessions this computer already sends, or from the coding events of your account. They never see a project, a session, a file, a conversation with a tool or any code. If you do not appear and greet someone, that one person sees your name and your country.
+
+Nobody can write to you before you greeted each other. What you write to someone goes to the Vibemon server, which keeps it so that both of you can read it, and to that person. It is not encrypted end to end. The server also keeps on which days both of you coded since you met, and shows that number to the two of you. A notice on a phone never holds what was written.
+
+**Leave** ends a conversation for you. **Hide** makes the two of you invisible to each other. **Report** also hides, and keeps the last 20 messages of the person you reported for us to look at. The other one gets no notice of any of these; after you leave, they can write again only once you have both said hello again. The app asks the server for the list and for new messages while that page is open, and about once a minute for new greetings while **Live coders** is on your board and the window is visible.
+
+## What Claude can read
+
+Nothing, until you connect it. **MCP connection** opens Claude in your browser; you add Vibemon there, sign in with your Vibemon account on vibemon.dev and agree. From then on, when you ask Claude about your work, Claude asks the Vibemon server and gets an answer from what this computer has already synced: which sessions wait for you and for how long, this week's post of a product and what was posted, what was done today, where it stands and the next step. That text goes to Anthropic, under the Claude account you connected, and its terms apply.
+
+Every project starts off. Claude gets only the ones you turn on, while connecting or later on **MCP connection**, and for the rest no more than how many of their sessions wait, without a name. Turning one on also sets it to sync, because Claude reads only what syncs. It never gets conversations, code, folder paths or what an approval is for, and it can change nothing. The server writes down which app was told what kind of thing, how many, when, and the project's name if it was one, and removes that after 90 days. It does not receive or keep your question. **Disconnect Claude** ends the connection at once and leaves the projects you chose as they were; turning a project's sync off takes it back.
+
 ## Not in this build
 
-Post statistics, image posts, uploading a plugin to the market and an MCP server are shown as not connected. They do nothing, send nothing, and store no credentials. Without Vibemon's server address in the build, the account, sync and SNS posting features above are shown as not available and send nothing. The **Assistant preview** page shows what an assistant would receive for the scope you pick; it is a preview on your computer only.
+Post statistics, image posts and uploading a plugin to the market are shown as not connected. They do nothing, send nothing, and store no credentials. Without Vibemon's server address in the build, the account, sync, SNS posting, live coder and Claude features above are shown as not available and send nothing.
 
 The repository still contains the earlier engine (CLI probes, relay, service clients) as library code and bundled helper files. The app in this version does not start or call them.

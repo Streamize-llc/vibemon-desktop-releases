@@ -203,7 +203,7 @@ Vibemon is a closed-source product. The macOS app is signed and notarized by App
 <details>
 <summary><b>What is not finished yet?</b></summary>
 
-Post statistics, image posts, uploading a plugin to the market and an MCP server appear in the app marked as not connected. They do nothing until they are ready.
+Post statistics, image posts and uploading a plugin to the market appear in the app marked as not connected. They do nothing until they are ready.
 </details>
 
 ## License
