@@ -1,6 +1,6 @@
 # What Vibemon reads, stores and sends
 
-This describes the desktop client in this repository, version 0.7. You sign in with a Vibemon account before you use an official build; signing in by itself reads no records and sends none. It reads coding-session files that are already on your computer and keeps a masked summary of the projects you choose. Official builds check for updates and report errors as described under **What leaves the app**. Looking for ideas, account sync and publishing are each off until you turn them on.
+This describes the desktop client in this repository, version 0.9. You sign in with a Vibemon account before you use an official build; signing in by itself reads no records and sends none. It reads coding-session files that are already on your computer and keeps a masked summary of the projects you choose. Official builds check for updates and report errors as described under **What leaves the app**. Looking for ideas, account sync and publishing are each off until you turn them on.
 
 ## What it reads
 
@@ -70,7 +70,7 @@ Debug builds, the demo, smoke tests, memory-only mode, command-line tools and bu
 
 A build from the release workflow asks one fixed address whether a newer version exists: a plain request for `latest.json`, with no cookies, account, identifier or query. It does this about every six hours and shortly after starting while **Settings → Update → Check and download automatically** is on (the default), and whenever you press **Check now**. With the setting off it makes no request on its own, except that a version already told it must update keeps checking until it has. The server sees your IP address and the request, as with any web page.
 
-Whether this computer is offered a new version early is decided on the computer, from a random number stored in `update.json` beside the store. That file also keeps the last minimum version. Neither is sent, and erasing your data draws a new number. Update packages come from the same address, and the app installs one only if it carries the release signature for exactly the announced version. Builds you make yourself have no update address and make no request.
+Whether this computer is offered a new version early is decided on the computer, from a random number stored in `update.json` beside the store. That file also keeps the last minimum version and which versions you have seen or put off. None of it is sent, and erasing your data draws a new number. Update packages come from the same address, and the app installs one only if it carries the release signature for exactly the announced version. Builds you make yourself have no update address and make no request.
 
 ### Ideas and drafts
 
