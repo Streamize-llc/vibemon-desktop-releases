@@ -3,56 +3,106 @@
   "site": "https://updates.vibemon.dev",
   "keep": 3,
   "current": {
-    "version": "0.10.1",
-    "notes": "Everything new in 0.10.0, listed below, and one fix.\n\nFixed\n\n- If nobody was signed in, the buttons on the update screens did nothing, so \"You're on the new version\" could not be left. They work now. If you are on that screen in 0.9.0 or 0.10.0, quit Vibemon and open it again: this version is put in place when you quit.\n\nNew since 0.9.0\n\n- Fifteen plugins drawn with dots, on your board, your phone and in the terminal.\n- Type vibemon in a terminal to see your plugins there. Add what you want to see, and your own Claude Code or Codex makes one.\n- In Claude Code it is /vibemon, in Codex $vibemon. Both are added to this computer now, and each has a switch in the settings.",
+    "version": "0.11.1",
+    "notes": "From drafts to finished content: Vibemon now proposes what could bring new people to your product, and your own Claude Code or Codex makes it, as a video, a picture or cards.\n\nContent\n\n- The first page is Content. Every Monday it shows three proposals over all your products, each with its cover, who it is for and why somebody would send it on.\n- Choose one and press Make it. Your own Claude Code or Codex opens in the product's folder, films the real product, draws the rest and puts the file together. You can watch it and keep working.\n- Look at it to the end, ask for a change in your own words, and post it yourself. Vibemon saves the file, copies the words and opens the page for posting. Nothing is posted without you.\n- Connect Threads on the same page, where you post, without going to Settings first.\n- Say how far it went, and the next proposals lean on that. A form that failed twice is left out.\n- Each piece has an address of its own for your product, so your site’s statistics can tell who came from it. Write the number down, and a form that brings people counts for more than one that is only seen.\n- New comments under your own pieces come first, before looking for strangers to answer.\n- Every number in a piece names where it is from, or the piece cannot be finished. A picture an image model drew says so.\n- Ask for one at any time: /vibemon in Claude Code or $vibemon in Codex, and what you want to post.\n- It needs Chrome, Edge, Brave or Chromium on the computer, and uses it without opening a window.\n- Ideas are looked for once a week instead of once a day, in one run for up to three products. This hands over more than before, so you are asked again before it starts.\n- My board is the second page now, and everything on it is as it was.\n\nPosts\n\n- Writing uses an account that is signed in. If you keep Claude Code or Codex in more than one folder, Vibemon only tried the usual one before and said you were not signed in.\n- A long session is read further back, up to 60 of the last week's requests. Only its last eight were read before.\n- Introductions follow the newest notes and your recent work, not a plan from months ago.\n- Posts no longer tell a plan as if it were done, and answers no longer claim an experience you did not have.\n- A post that says 3D, SHA-256 or \"in closed testing\" is no longer thrown away as an unproven number or a secret.",
     "words": {
       "en": [
-        "Fifteen new plugins drawn with dots, on your board and your phone",
-        "Type vibemon in a terminal to see your plugins there",
-        "Add what you want to see to make one. In Claude Code it is /vibemon, in Codex $vibemon",
-        "Both commands are added to this computer now. Each has a switch in Settings"
+        "Every Monday, three content ideas that could bring new people in",
+        "Pick one, and your own Claude Code or Codex makes the video, picture or cards",
+        "Watch it, change it in words, then post it. Nothing goes up without you",
+        "My board is now the second page, just as you left it"
       ],
       "ko": [
-        "점으로 그린 새 플러그인 15개를 보드와 휴대폰에서 볼 수 있어요",
-        "터미널에 vibemon이라고 치면 플러그인이 보여요",
-        "뒤에 보고 싶은 것을 적으면 새로 만들어요. Claude Code는 /vibemon, Codex는 $vibemon",
-        "이제 두 명령어가 이 컴퓨터에 들어가요. 환경설정에서 각각 끌 수 있어요"
+        "월요일마다 제품에 새 사람을 데려올 콘텐츠 3개를 제안해요",
+        "하나를 고르면 내 Claude Code나 Codex가 영상, 그림, 카드로 만들어요",
+        "끝까지 보고 말로 고친 뒤 직접 올려요. 승인 없이는 올라가지 않아요",
+        "내 보드는 두 번째 화면이 됐고 내용은 그대로예요"
       ]
     },
-    "pub_date": "2027-01-01T09:35:54Z",
+    "pub_date": "2027-01-01T18:32:07Z",
     "platforms": {
       "darwin-aarch64": {
-        "file": "VibeMon_0.10.1_aarch64.app.tar.gz",
-        "sha256": "dd64c912e4cb601182c64640b8958dff849a788fca55769254f113c006bdc7b0",
-        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnU4Qjl6NUkyMVdCbFhEdEJqWjBwa25CbmY4NFI1ZGtrNXM3WnNrVXBmOUxmdmQvc1VFSk5kcHRpNElja0hMa1IrMHh3SUgxSWEyZ3FjcFdRN3phaTUxLzhpRm5aWVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk0NDg2CWZpbGU6VmliZU1vbi5hcHAudGFyLmd6CXZlcnNpb246MC4xMC4xCnRsL3QzQjNBVWJGamJ6cENETzc3L2FEMDlZQjhYVm12a1dUWlhXNzRtaHF1ellGMUZOWFArOXpWZWxRNUdLNVVUamJYTWVWaUY3NXJCREFFdjZFK0JRPT0K"
+        "file": "VibeMon_0.11.1_aarch64.app.tar.gz",
+        "sha256": "84109b8da98608f6b872e510c71140c894828f2547eab276cc643b0c6bb64a79",
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnU4Qjl6NUkyMVFvdkZ0K3N2T0FDaDkxQlAvRUR6ZXpVei8rZU1QMnpwMlR2VnpIamNaSHM5TWJHUnBqRW5qc2lYVDVMdWw2M1hQUzh0SlBYclc0cmJJNElNbFNSRmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI2NzA0CWZpbGU6VmliZU1vbi5hcHAudGFyLmd6CXZlcnNpb246MC4xMS4xClFFOVc0bWdBSmpYTTAwMXEvZ3JEMHlUa3p2d0Z3d2RFOElsVmFBK3RNa0JJZmVFUUVDc0hOaGxjQzVKVFI5WFY2M3lmd2V6ZUJuMjhqMjNhSmZ0dEFRPT0K"
       },
       "darwin-x86_64": {
-        "file": "VibeMon_0.10.1_x64.app.tar.gz",
-        "sha256": "80873e7ddbe4f62b59055b5e99848f798b33fab6302b97765f42cfa8341cfa4e",
-        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnU4Qjl6NUkyMWZkY3A2UXI1OStQbXdFTkt4bjdIVVdWU1duL2txWFZvOVdSUUw5THBaOGlWWFNqUWZDQXByV3FqOFhidCtkSm9vMHluQ0hkV1pMNGduZnhlL0s5VXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk0NjI5CWZpbGU6VmliZU1vbi5hcHAudGFyLmd6CXZlcnNpb246MC4xMC4xCjRobzRXVy9Nbm9mNytkeXc0NjJJS2ovV3lUM0RsN29tTklZVDhKTEprZGtJUnZlRFhsbVhWSFR1enpsT0g4ZDBOQzNPTEhkOHVxTjBwZ2dHS2xBekJBPT0K"
+        "file": "VibeMon_0.11.1_x64.app.tar.gz",
+        "sha256": "acfa2fee06f12454341f55768a97f69a20e62e36a11fa91d4e581f307bcce9fe",
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnU4Qjl6NUkyMWNGVXJvdk1OWVVNM3BZTFdlcFN6VTl2OHp4OVJaSWttcHB4WVFHYklWT3RSckZRUldvZXJVTzJkQVgxcjdsWi84R0EwV2UrSVhVWFpvdkQwQTh2dlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI2Nzk4CWZpbGU6VmliZU1vbi5hcHAudGFyLmd6CXZlcnNpb246MC4xMS4xClR5K1VKQ3NLem8yaUY4Q2kza3NrM0kvL2xaM3NQaVJyZ0dacmQ5d3ZucTZ1ckRyUVFPNHJtMEprUE9ZQjVwTnVyU1RRRytGZTNxdlhhOVAxUC9BaEJRPT0K"
       },
       "windows-x86_64": {
-        "file": "VibeMon_0.10.1_x64-setup.exe",
-        "sha256": "1b05c0b021129dd7999a32b44668759823c4a216044eff4451479fad96d71aec",
-        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnU4Qjl6NUkyMVpmdGNlMWtzRmVLa2dQNGYwMVM4ZHgxcWlnYVZBSEJhL0E2N0Z5ZjZvZW1YZ0VnL0czellidVNXSTdlYmZZMFl3QWllR0Jia0hWQ0RwSXBSb010WlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk2MTEzCWZpbGU6VmliZU1vbl8wLjEwLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTAuMQpFZnNkS0dlVzgyNTc2T1AvUklocW42NkhDRG10L0dUeGtmdzlyMHBIQWFhSmR6RWNPTmljS1IwQngrUTBJU1pwUElqZnhRNXVYODU4eWMxVExJSXJEUT09Cg=="
+        "file": "VibeMon_0.11.1_x64-setup.exe",
+        "sha256": "37143b9e05bd1b7dfba4cef6ae0293e145b5a47d9f24bea62df39fa4e0a59f65",
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnU4Qjl6NUkyMWJwc0JuRVJhcTNERi8rZ2NBQm9reHM3NWZoMFE1ZGI2VUk2SkEwd2hjQ0F6SHJNNFpIN0Y3Y0VvdE5BV2ZnVlFzdWJ6RlNHeCsrYmcrTjBGUjQyUXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI3NDAzCWZpbGU6VmliZU1vbl8wLjExLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEuMQpDQ1B4bzA1Q29KNUoyTHY1WmYvZllsT0QyVFdzL3A1cU9yTjlJUmJhOStiVGk2YXNjM1BjWUJJL2RHeWI1UVRXRWlDdnc5Zjh1bG5lTkJPU2Z3UzhEQT09Cg=="
       }
     },
     "installers": {
       "darwin-aarch64": {
-        "file": "VibeMon_0.10.1_aarch64.dmg",
-        "sha256": "1c601d1f50c1af0e40f524cba4cd6f2e34d076316774ef157b866e8119295955"
+        "file": "VibeMon_0.11.1_aarch64.dmg",
+        "sha256": "e8c6c7c3a55a3d6888059100a4afff840419a60a171b51f64a3bce6b47a61f91"
       },
       "darwin-x86_64": {
-        "file": "VibeMon_0.10.1_x64.dmg",
-        "sha256": "5a7d0415d9bec589db983fbaed59cb461a3665227f3f2874af9c384598f44590"
+        "file": "VibeMon_0.11.1_x64.dmg",
+        "sha256": "ab347a666ac72cebba4da34dbc5cd4e7e2b60669fc5055ccd0326e241702070a"
       },
       "windows-x86_64": {
-        "file": "VibeMon_0.10.1_x64-setup.exe",
-        "sha256": "1b05c0b021129dd7999a32b44668759823c4a216044eff4451479fad96d71aec"
+        "file": "VibeMon_0.11.1_x64-setup.exe",
+        "sha256": "37143b9e05bd1b7dfba4cef6ae0293e145b5a47d9f24bea62df39fa4e0a59f65"
       }
     }
   },
   "previous": [
+    {
+      "version": "0.10.1",
+      "notes": "Everything new in 0.10.0, listed below, and one fix.\n\nFixed\n\n- If nobody was signed in, the buttons on the update screens did nothing, so \"You're on the new version\" could not be left. They work now. If you are on that screen in 0.9.0 or 0.10.0, quit Vibemon and open it again: this version is put in place when you quit.\n\nNew since 0.9.0\n\n- Fifteen plugins drawn with dots, on your board, your phone and in the terminal.\n- Type vibemon in a terminal to see your plugins there. Add what you want to see, and your own Claude Code or Codex makes one.\n- In Claude Code it is /vibemon, in Codex $vibemon. Both are added to this computer now, and each has a switch in the settings.",
+      "words": {
+        "en": [
+          "Fifteen new plugins drawn with dots, on your board and your phone",
+          "Type vibemon in a terminal to see your plugins there",
+          "Add what you want to see to make one. In Claude Code it is /vibemon, in Codex $vibemon",
+          "Both commands are added to this computer now. Each has a switch in Settings"
+        ],
+        "ko": [
+          "점으로 그린 새 플러그인 15개를 보드와 휴대폰에서 볼 수 있어요",
+          "터미널에 vibemon이라고 치면 플러그인이 보여요",
+          "뒤에 보고 싶은 것을 적으면 새로 만들어요. Claude Code는 /vibemon, Codex는 $vibemon",
+          "이제 두 명령어가 이 컴퓨터에 들어가요. 환경설정에서 각각 끌 수 있어요"
+        ]
+      },
+      "pub_date": "2027-01-01T09:35:54Z",
+      "platforms": {
+        "darwin-aarch64": {
+          "file": "VibeMon_0.10.1_aarch64.app.tar.gz",
+          "sha256": "dd64c912e4cb601182c64640b8958dff849a788fca55769254f113c006bdc7b0",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnU4Qjl6NUkyMVdCbFhEdEJqWjBwa25CbmY4NFI1ZGtrNXM3WnNrVXBmOUxmdmQvc1VFSk5kcHRpNElja0hMa1IrMHh3SUgxSWEyZ3FjcFdRN3phaTUxLzhpRm5aWVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk0NDg2CWZpbGU6VmliZU1vbi5hcHAudGFyLmd6CXZlcnNpb246MC4xMC4xCnRsL3QzQjNBVWJGamJ6cENETzc3L2FEMDlZQjhYVm12a1dUWlhXNzRtaHF1ellGMUZOWFArOXpWZWxRNUdLNVVUamJYTWVWaUY3NXJCREFFdjZFK0JRPT0K"
+        },
+        "darwin-x86_64": {
+          "file": "VibeMon_0.10.1_x64.app.tar.gz",
+          "sha256": "80873e7ddbe4f62b59055b5e99848f798b33fab6302b97765f42cfa8341cfa4e",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnU4Qjl6NUkyMWZkY3A2UXI1OStQbXdFTkt4bjdIVVdWU1duL2txWFZvOVdSUUw5THBaOGlWWFNqUWZDQXByV3FqOFhidCtkSm9vMHluQ0hkV1pMNGduZnhlL0s5VXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk0NjI5CWZpbGU6VmliZU1vbi5hcHAudGFyLmd6CXZlcnNpb246MC4xMC4xCjRobzRXVy9Nbm9mNytkeXc0NjJJS2ovV3lUM0RsN29tTklZVDhKTEprZGtJUnZlRFhsbVhWSFR1enpsT0g4ZDBOQzNPTEhkOHVxTjBwZ2dHS2xBekJBPT0K"
+        },
+        "windows-x86_64": {
+          "file": "VibeMon_0.10.1_x64-setup.exe",
+          "sha256": "1b05c0b021129dd7999a32b44668759823c4a216044eff4451479fad96d71aec",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnU4Qjl6NUkyMVpmdGNlMWtzRmVLa2dQNGYwMVM4ZHgxcWlnYVZBSEJhL0E2N0Z5ZjZvZW1YZ0VnL0czellidVNXSTdlYmZZMFl3QWllR0Jia0hWQ0RwSXBSb010WlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk2MTEzCWZpbGU6VmliZU1vbl8wLjEwLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTAuMQpFZnNkS0dlVzgyNTc2T1AvUklocW42NkhDRG10L0dUeGtmdzlyMHBIQWFhSmR6RWNPTmljS1IwQngrUTBJU1pwUElqZnhRNXVYODU4eWMxVExJSXJEUT09Cg=="
+        }
+      },
+      "installers": {
+        "darwin-aarch64": {
+          "file": "VibeMon_0.10.1_aarch64.dmg",
+          "sha256": "1c601d1f50c1af0e40f524cba4cd6f2e34d076316774ef157b866e8119295955"
+        },
+        "darwin-x86_64": {
+          "file": "VibeMon_0.10.1_x64.dmg",
+          "sha256": "5a7d0415d9bec589db983fbaed59cb461a3665227f3f2874af9c384598f44590"
+        },
+        "windows-x86_64": {
+          "file": "VibeMon_0.10.1_x64-setup.exe",
+          "sha256": "1b05c0b021129dd7999a32b44668759823c4a216044eff4451479fad96d71aec"
+        }
+      }
+    },
     {
       "version": "0.10.0",
       "notes": "Plugins drawn with dots. They show on your board, on your phone and in the terminal.\n\nIn the terminal\n\n- Type vibemon to see your plugins there. vibemon cost shows one, vibemon list names them all, and vibemon --once prints them and ends.\n- Type what you want to see, such as vibemon show what I spent today, and your own Claude Code or Codex opens right there and draws it. Leave it with /exit, and the new plugin shows in its place. vibemon new asks what you want to see.\n- Arrow keys choose one, Enter makes it large, and q leaves. What you add or tick there is on your board too.\n- The app has to be open. What the terminal shows stays on this computer.\n\nOne word: vibemon\n\n- vibemon in a terminal shows your plugins. /vibemon in Claude Code, or $vibemon in Codex, and what you want to see makes one. It was /vibemon-plugin before, which is gone.\n- /vibemon handoff sums up a session for whoever goes on, now in every project without adding it to each. By itself, /vibemon says what it can do.\n- You no longer have to switch them on. They are added when the first setup is finished. If you update, they are added after you have read what is new.\n- Each has a switch in the settings, under the coding tools. Switched off, its command is removed and does not come back by itself. If you had switched the command for plugins off in an earlier version, switch it off once more: those versions kept no note of that.\n\nFifteen new plugins in the market\n\n- My turn, Cost, Allowance, City, Timetable, Memory, To do, Deploys, Rocket, Hourglass, Race, Stars, Lines, Campfire and Jump, a small game.\n- Cost is an estimate at the public list price, not your bill.\n- Deploys and Stars ask GitHub and Vercel through your own gh and vercel, and only while they are on a board or in a terminal. One switch in the settings turns that off.\n- Ask for dots or the terminal when you make a plugin of your own, and it shows there too.\n\nFixed\n\n- The picture of your own plugin on a team's board never names a file.\n- If another copy of the app held the connection to your coding tool when Vibemon started, making a plugin from that tool did not work until the next start. Now Vibemon tries again.\n- On Windows, work in a second working tree of a repository now counts for that repository.",
@@ -102,59 +152,11 @@
           "sha256": "856397bd7951d4eb8ce87d9df98977fc85b2f16a8aea5a9f531b81c5f13f7e96"
         }
       }
-    },
-    {
-      "version": "0.9.0",
-      "notes": "Updates have their own full-window screens, and a downloaded update is put in place however you quit.\n\nUpdates\n\n- When a new version is downloaded, the window shows it once with one line on what is better. \"Maybe later\" puts it off, and \"Update ready\" at the top brings it back.\n- If you choose to update, you see how far the download is. The app closes and opens again by itself.\n- If a version can no longer connect, the app says so and asks for the update before anything else. What you saved stays.\n- After an update you read what changed, in the language of the app.\n- If an update fails, the app says why and offers another try or the website.\n\nFixed\n\n- On a Mac, quitting with Cmd+Q, from the menu or the Dock, or by shutting down did not put a downloaded update in place. Now it does.",
-      "words": {
-        "en": [
-          "Quitting any way you like now puts the new version in place",
-          "Update screens fill the window and show how far along it is",
-          "What changed is told in your language"
-        ],
-        "ko": [
-          "어떻게 종료해도 새 버전으로 바뀌어요",
-          "업데이트 화면이 창을 꽉 채우고, 얼마나 받았는지 보여 줘요",
-          "바뀐 점을 한국어로 읽을 수 있어요"
-        ]
-      },
-      "pub_date": "2026-12-31T04:00:59Z",
-      "platforms": {
-        "darwin-aarch64": {
-          "file": "VibeMon_0.9.0_aarch64.app.tar.gz",
-          "sha256": "42853cd9e3ed2fcdd05c29ccf782fda1b91a2bfec1b1679ba599686ff31c1d77",
-          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnU4Qjl6NUkyMVJmSFlybWJyQ0xCQjRad24wOHA5SUFZbzJrT0xIRDBkeUNJcEphemsrNEhaNVNES0djR25KYWZPMVU5N2ZwV0V1ckFCUld0aWZFd0h4eTJPODlZaFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njg0MTE0CWZpbGU6VmliZU1vbi5hcHAudGFyLmd6CXZlcnNpb246MC45LjAKRG5ZQmZCOVg1S1l4bWxJUnVkeWpNYWVNNHJQVTBjUWd3SlpWSCt5WW1nVjFCWXpjOEd3SzVPaXZvRTJDTytFWGJPRVRBclpIS0Z0SE5HU1ZVRmF2QXc9PQo="
-        },
-        "darwin-x86_64": {
-          "file": "VibeMon_0.9.0_x64.app.tar.gz",
-          "sha256": "21a5c029153182fa37c10140185f83b541affc16c2fb758c2642f414eec3d6de",
-          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnU4Qjl6NUkyMWVjekZ1QUx5SFl2S0lWZzU3UENKajlqQ2R5cnVnQnlQT2xpSnlYV3Vtc2pCR2QzSzh0SnEvZjhuZkE4K3E5alRCUmRVRUY2dktrRjZEY1hqRzFBM1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjgzNzcxCWZpbGU6VmliZU1vbi5hcHAudGFyLmd6CXZlcnNpb246MC45LjAKYmsxTG9hRGdDRkR4OFJRK0JMSUh0dG4xRktVR3YzUW5MNFVkaEdPZWdIc29hWDErKzdxeVVISU1BaVBub1c2T0ZxTFBaRzNDNkdoTEpuOCtrc0hMRFE9PQo="
-        },
-        "windows-x86_64": {
-          "file": "VibeMon_0.9.0_x64-setup.exe",
-          "sha256": "2cc8f02f7ae17e09aa4e9b6ec1f336136a26a54914ca632cc8828f1851ab713c",
-          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnU4Qjl6NUkyMVJtODdtbjZwaDFwL0tyWktuTHhybHkwR2MrRkI1akllOVJMU2E1MXVRNUFEdi9xcHhIS2VmNG41LzJicXdHTVZvNy8yNUF3WWJtRWVOWENSWjBxQXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njg1ODQ3CWZpbGU6VmliZU1vbl8wLjkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45LjAKSFFoREh3VWxieGE4TDYyVFhWZ05iczZ1UjJtT0JsL1NJUklpblZHWHZZTGc5dmhzRE4wNUlYOU94MHR2a09FMlIzSVVQaDEwQWxUZ1F3elJQMjcxRHc9PQo="
-        }
-      },
-      "installers": {
-        "darwin-aarch64": {
-          "file": "VibeMon_0.9.0_aarch64.dmg",
-          "sha256": "9d63a22398318972d14485e95e08024c605eeba1e7d1ef061115143795714efb"
-        },
-        "darwin-x86_64": {
-          "file": "VibeMon_0.9.0_x64.dmg",
-          "sha256": "401d2e7cac525cf28b48d023d22c690e7dec5accbca7339796879603d82c1d39"
-        },
-        "windows-x86_64": {
-          "file": "VibeMon_0.9.0_x64-setup.exe",
-          "sha256": "2cc8f02f7ae17e09aa4e9b6ec1f336136a26a54914ca632cc8828f1851ab713c"
-        }
-      }
     }
   ],
   "withdrawn": [],
   "policy": {
     "minimum": null,
-    "rollout": 100
+    "rollout": 1
   }
 }
