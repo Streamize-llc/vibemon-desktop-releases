@@ -60,7 +60,7 @@ The first screen is a board of boxes that you choose, and every number on it is 
 
 - **Who is waiting for you.** The session that needs an approval, asked a question or finished while you were away, over every open Claude Code and Codex window.
 - **Pick more from the market.** More than 25 boxes: unfinished work, work time by project, allowance left, a launch checklist, yesterday's stand-up note, a client invoice, a pixel office where your agents sit. Each opens as a full screen, and you see it with your own records before you add it.
-- **Make your own.** Say what you want to see. Your Claude Code or Codex draws it, looks at the picture and fixes it. You can do it in the app, or switch on a command and type `/vibemon-plugin` in Claude Code or `$vibemon-plugin` in Codex. The drawing uses a made-up week, never your records, and a finished box runs in a closed frame without network access.
+- **Make your own.** Say what you want to see. Your Claude Code or Codex draws it, looks at the picture and fixes it. You can do it in the app, type `vibemon` and your wish in a terminal, or `/vibemon` in Claude Code and `$vibemon` in Codex. The drawing uses a made-up week, never your records, and a finished box runs in a closed frame without network access.
 - **On your phone too.** Switch on sync for a project and its board, posts and waiting sessions show in the VibeMon app for iPhone and Android.
 
 ## You are not coding alone
@@ -147,7 +147,7 @@ The handoff shows what the agent reported, what the command history confirms and
 | --- | --- |
 | **Reads** | Claude Code and Codex session files, read-only, for the folders you choose, and the state those tools report about open sessions. Never their login files or tokens, never their settings or hooks. |
 | **Keeps** | A masked summary in an encrypted store on this computer. No source code, diffs, tool output, file contents or full transcripts. |
-| **Sends** | Nothing about your work by default. The app signs you in, asks the update address whether a newer version exists and reports its own errors. **Open in X** and **Open in Threads** hand the draft text to your browser. Looking for ideas hands masked requests and results of the last seven days to your own Claude Code or Codex. That, sync to your phone, teams and posting from the app each send only after you turn them on. |
+| **Sends** | Nothing about your work by default. The app signs you in, asks the update address whether a newer version exists and reports its own errors. **Open in X** and **Open in Threads** hand the draft text to your browser. Looking for ideas hands masked requests and results of the last seven days to your own Claude Code or Codex. That, sync to your phone, teams and posting from the app each send only after you turn them on. Plugins that show deploys or stars ask GitHub and Vercel through your own `gh` and `vercel`, only while you have one on a board or in a terminal. |
 | **Erases** | Remove a project and its summary goes with it. One button erases everything. The original session files are never touched. |
 
 The full list is in [PRIVACY.md](PRIVACY.md).
@@ -204,7 +204,7 @@ Only after you agree. Then the Claude Code or Codex already on your computer rea
 <details>
 <summary><b>Will it change my Claude Code or Codex setup?</b></summary>
 
-Not unless you ask it to. It adds no hooks and approves nothing on their behalf; it reads what they already write. One switch, **Make plugins in Claude Code or Codex**, is off at first. Turning it on adds one command and one entry named `vibemon-plugin` to those tools, and turning it off takes both out again.
+One thing: when the first setup is finished it adds one command, `/vibemon`, and one connection named `vibemon-plugin`, so you can make plugins from there. The switch **Use Vibemon in Claude Code or Codex** in the settings takes both out again, and they stay out. It adds no hooks and approves nothing on their behalf; it reads what they already write. Switch it off before you delete the app, or both stay behind. `claude mcp remove --scope user vibemon-plugin` or `codex mcp remove vibemon-plugin` removes the connection by hand.
 </details>
 
 <details>
