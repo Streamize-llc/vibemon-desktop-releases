@@ -157,6 +157,6 @@
   "withdrawn": [],
   "policy": {
     "minimum": null,
-    "rollout": 1
+    "rollout": 100
   }
 }
